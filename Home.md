@@ -39,3 +39,7 @@ O serviço DHCP automatiza a atribuição de endereços IP na sua rede. Esta se�
 
 ### 9. Servidor Proxy (Squid)
 Squid é um servidor proxy que melhora o desempenho e a segurança ao cache de conteúdo web. Nesta seção, você aprenderá a configurar e gerenciar o Squid para otimizar o acesso à internet e controlar o uso da largura de banda.
+
+---
+
+**PRÓXIMA SEÇÃO**: [Requisitos mínimos](https://github.com/albertofelipe/linux-server-imp/wiki/1.-Requisitos-M%C3%ADnimos)
